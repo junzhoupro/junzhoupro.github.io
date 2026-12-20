@@ -104,5 +104,16 @@
     "sortOrder": 9,
     "alumni": false,
     "isTeam": false
+  },
+  {
+    "id": "bai-xue",
+    "name": "Bai Xue",
+    "title": "Associate Research Scientist",
+    "role": "Collaborator",
+    "bio": "Collaborator on differentiable quadratic programming learning for constrained hyperspectral imagery uplifting from RGB.",
+    "website": "https://sites.google.com/umbc.edu/baixue/bai-xue",
+    "sortOrder": 10,
+    "alumni": false,
+    "isTeam": false
   }
 ]
